@@ -5,30 +5,66 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SilverTV</title>
   <style>
-    body { font-family: system-ui, "Noto Sans TC", sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+    body { font-family: system-ui, "Noto Sans TC", sans-serif; max-width: 960px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+    img.banner { max-width: 100%; height: auto; border-radius: 8px; }
     h1 { font-size: 2rem; }
     a { color: #0b66c3; }
     .muted { color: #666; font-size: 0.9rem; margin-top: 40px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 40px; margin-top: 8px; }
+    .grid > .en { color: #333; }
+    .grid h2 { font-size: 1.2rem; margin: 24px 0 8px; }
+    .lang-head { font-size: 0.8rem; letter-spacing: 1px; color: #888; text-transform: uppercase; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+    @media (max-width: 680px) { .grid { grid-template-columns: 1fr; gap: 4px; } .lang-head.en-head { margin-top: 24px; } }
   </style>
 </head>
 <body>
-  <img src=tv_banner.png>
+  <img class="banner" src="tv_banner.png" alt="SilverTV">
   <h1>SilverTV</h1>
-  <p>SilverTV 是一款 Android TV 電子相框／輪播應用程式。使用者以自己的 Google 帳號授權後，App 以唯讀方式（drive.readonly）讀取使用者 Google 雲端硬碟中指定資料夾的相片與音樂，並在電視上輪播顯示。</p>
 
-  <h2>主要功能</h2>
-  <ul>
-    <li>讀取使用者選定的 Google 雲端硬碟資料夾相片，於電視輪播</li>
-    <li>唯讀存取，App 不會修改或刪除使用者雲端中的檔案</li>
-    <li>相片僅暫存於本機裝置供顯示，不上傳至任何第三方伺服器</li>
-  </ul>
+  <div class="grid">
+    <div class="lang-head">中文</div>
+    <div class="lang-head en-head">English</div>
 
-  <h2>相關文件</h2>
-  <ul>
-    <li><a href="privacy.html">隱私權政策</a></li>
-    <li><a href="terms.html">服務條款</a></li>
-  </ul>
+    <div class="zh">
+      <p>SilverTV 是一款 Android TV 電子相框／輪播應用程式。使用者以自己的 Google 帳號授權後，App 以唯讀方式（drive.readonly）讀取使用者 Google 雲端硬碟中指定資料夾的相片與音樂，並在電視上輪播顯示。</p>
+    </div>
+    <div class="en">
+      <p>SilverTV is a digital photo frame / slideshow app for Android TV. After you sign in with your own Google account, the app reads photos and music from a folder you choose in your Google Drive, using read-only access (drive.readonly), and plays them as a slideshow on your TV.</p>
+    </div>
 
-  <p class="muted">聯絡我們：titan86@gmail.com</p>
+    <div class="zh">
+      <h2>主要功能</h2>
+      <ul>
+        <li>讀取使用者選定的 Google 雲端硬碟資料夾相片，於電視輪播</li>
+        <li>唯讀存取，App 不會修改或刪除使用者雲端中的檔案</li>
+        <li>相片僅暫存於本機裝置供顯示，不上傳至任何第三方伺服器</li>
+      </ul>
+    </div>
+    <div class="en">
+      <h2>Features</h2>
+      <ul>
+        <li>Plays photos from a Google Drive folder you select, as a slideshow on your TV</li>
+        <li>Read-only access — the app never modifies or deletes files in your Drive</li>
+        <li>Photos are cached only on your device for display, never uploaded to any third-party server</li>
+      </ul>
+    </div>
+
+    <div class="zh">
+      <h2>相關文件</h2>
+      <ul>
+        <li><a href="privacy.html">隱私權政策</a></li>
+        <li><a href="terms.html">服務條款</a></li>
+      </ul>
+    </div>
+    <div class="en">
+      <h2>Documents</h2>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p class="muted">聯絡我們 / Contact: titan86u@gmail.com</p>
 </body>
 </html>
